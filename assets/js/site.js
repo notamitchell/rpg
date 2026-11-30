@@ -202,3 +202,17 @@
   }
   requestAnimationFrame(frame);
 })();
+// Liveplay: swap the poster for the YouTube player on click, so YouTube loads nothing until then.
+(function () {
+  var a = document.getElementById('liveplayVideo'); if (!a) return;
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.id + '?autoplay=1&rel=0';
+    f.title = 'To the Cyclorama liveplay';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    a.replaceWith(f);
+    f.focus();
+  });
+})();
