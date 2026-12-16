@@ -47,11 +47,12 @@ svg.ext { display: inline-block; vertical-align: -1px; margin-left: 3px; }
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; background: linear-gradient(var(--sky) 0 calc(var(--skyh) + 12px), var(--ground) 0); color: var(--cream); --stripe: clamp(44px, 7vw, 84px); --skyh: clamp(300px, 40vw, 440px); }
 .hero .sky { height: var(--skyh); background: radial-gradient(70% 90% at 50% 20%, var(--sky-2) 0%, var(--sky) 65%); }
-.hero .river { position: absolute; left: 0; right: 0; top: calc(var(--skyh) - 60px); width: 100%; height: 150px; display: block; z-index: 1; }
+.hero .river { position: absolute; left: 0; right: 0; top: calc(var(--skyh) - 60px); width: 100%; height: 150px; display: block; z-index: 4; }
 .hero .stripe { position: absolute; z-index: 2; top: 0; bottom: 0; left: 50%; width: var(--stripe); transform: translateX(-50%); background: var(--cream); }
-.hero .earth { position: relative; z-index: 3; padding-block: 90px 40px; }
+.hero .earth { position: relative; z-index: 5; padding-block: 90px 40px; }
 .hero .lines { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; top: calc(var(--skyh) + 70px); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='70' viewBox='0 0 600 70'%3E%3Cpath d='M0 40 C100 20 200 20 300 40 S500 60 600 40' fill='none' stroke='%232d4a36' stroke-width='1.3' opacity='.7'/%3E%3C/svg%3E"); background-size: 600px 70px; }
-.hero .moon { position: absolute; z-index: 4; left: 50%; top: clamp(18px, 3vw, 34px); width: clamp(210px, 27vw, 320px); aspect-ratio: 1; transform: translateX(-50%); }
+.hero .horizon { position: absolute; z-index: 3; left: 0; right: 0; top: 0; height: calc(var(--skyh) + 45px); overflow: hidden; pointer-events: none; }
+.hero .moon { position: absolute; left: 50%; top: clamp(18px, 3vw, 34px); width: clamp(210px, 27vw, 320px); aspect-ratio: 1; transform: translateX(-50%); }
 .hero .moon img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero .moon .glow { position: absolute; inset: -18%; border-radius: 50%; background: radial-gradient(circle, rgba(244,240,228,.22) 30%, transparent 68%); }
 .hero .moon .cicada { width: 86%; height: auto; inset: 18% auto auto 7%; filter: drop-shadow(0 3px 4px rgba(0,0,0,.25)); animation: hum 7s ease-in-out infinite; transform-origin: 50% 40%; }
@@ -66,7 +67,7 @@ svg.ext { display: inline-block; vertical-align: -1px; margin-left: 3px; }
 .jump { display: grid; grid-template-columns: repeat(2, auto); gap: 2px 26px; font-family: var(--display); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; }
 .jump a { color: #c9d0c8; text-decoration: none; padding: 2px 0; }
 .jump a:hover, .jump a:focus-visible { color: var(--lichen); text-decoration: underline; text-underline-offset: 4px; }
-.hero .star { display: block; position: relative; z-index: 3; width: clamp(100px, 12vw, 150px); margin: 20px auto 0; }
+.hero .star { display: block; position: relative; z-index: 5; width: clamp(100px, 12vw, 150px); margin: 20px auto 0; }
 @media (max-width: 760px) {
   .hero { --stripe: 44px; --skyh: 290px; }
   .hero .stripe { bottom: auto; height: calc(var(--skyh) + 40px); }
@@ -320,3 +321,7 @@ footer .fine { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.12);
 .credits-foot { background: var(--night); }
 .credits-foot .wrap { padding-block: 28px; display: block; }
 .rat-word .a { margin-right: .16em; }
+
+/* Scroll parallax: the moon sets behind the horizon while the cicada rises off it (set from coldbrood.js). */
+.hero .moon { translate: 0 var(--moon-y, 0px); will-change: translate; }
+.hero .moon .cicada { translate: 0 var(--cicada-y, 0px); will-change: translate; }

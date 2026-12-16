@@ -1,6 +1,21 @@
 // Cold Brood: page effects. Each block runs only when its section is on the page.
 var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// Hero parallax: as the page scrolls, the moon sinks behind the horizon while the cicada lifts off it and hangs in the sky.
+(function () {
+  var moon = document.getElementById('moon'), hero = document.querySelector('.hero');
+  if (!moon || !hero || still) return;
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var y = Math.min(window.scrollY, hero.offsetHeight);
+    moon.style.setProperty('--moon-y', (y * 1.2).toFixed(1) + 'px');
+    moon.style.setProperty('--cicada-y', (y * -0.45).toFixed(1) + 'px');
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+})();
+
 // Ken Burns panoramas: each .kb pans and zooms between the shots in data-shots [x, y, zoom, x2, y2, zoom2, seconds].
 (function () {
   var GAP = 2.5;
