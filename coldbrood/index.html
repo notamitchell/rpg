@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cold Brood · Ballarat 1925 · a Call of Cthulhu scenario</title>
+<meta name="description" content="A Call of Cthulhu sandbox investigation set in Ballarat in 1925. Something is eating the town's pets, and the investigators have three days to find out what. For one to three sessions. On DriveThruRPG.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cold Brood · Ballarat 1925">
+<meta property="og:description" content="A Call of Cthulhu scenario. Ballarat, 1925: lost-pet posters on every wall, a town in perpetual winter, and something stirring in the buried river under Alfred Hall.">
+<meta property="og:image" content="https://notamitchell.github.io/rpg/coldbrood/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d3a6e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/cinzel-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/coldbrood.css">
+</head>
+<body>
+<header class="hero">
+  <div class="sky" aria-hidden="true"></div>
+  <svg class="river" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40 C120 12 220 12 330 36 S560 62 680 40 S880 10 1000 34 L1000 96 C880 76 780 80 680 102 S440 134 330 104 S120 80 0 100 Z" fill="#f4f0e4"/>
+  </svg>
+  <div class="lines" aria-hidden="true"></div>
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="moon" aria-hidden="true">
+    <span class="glow"></span>
+    <img src="assets/img/moon.webp" alt="" width="480" height="480">
+    <img class="cicada" src="assets/img/cover-cicada.webp" alt="" width="735" height="341">
+  </div>
+  <div class="earth">
+    <div class="wrap hero-body">
+      <div class="hero-title">
+        <h1><span>Cold</span> <span>Brood</span></h1>
+        <div class="place">BALLARAT · 1925</div>
+        <p class="tagline">A Call of Cthulhu scenario. The pets of Ballarat are going missing, and the winter will not end.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn primary" href="https://www.drivethrurpg.com/en/product/528712/cold-brood" rel="external">Get it on DriveThruRPG ✦</a>
+        <nav class="jump" aria-label="On this page">
+          <a href="#premise">The premise</a>
+          <a href="#setting">The setting</a>
+          <a href="#a-rat">Cold Brood, cold brew</a>
+          <a href="#weather">Perpetual winter</a>
+          <a href="#keeper">For the Keeper</a>
+          <a href="#handouts">Handouts</a>
+          <a href="#film">Ballarat on film</a>
+          <a href="#before-you-play">Before you play</a>
+        </nav>
+      </div>
+    </div>
+    <svg class="star" viewBox="-100 -100 200 200" aria-hidden="true">
+      <path d="M0 -92 L17 -41 L65 -65 L41 -17 L92 0 L41 17 L65 65 L17 41 L0 92 L-17 41 L-65 65 L-41 17 L-92 0 L-41 -17 L-65 -65 L-17 -41 Z" fill="#0f1a14" stroke="#f4f0e4" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</header>
+
+<div class="ticket-band">
+  <div class="wrap">
+    <dl class="ticket" aria-label="At a glance">
+      <div><dt>System</dt><dd>Call of Cthulhu<small>A Miskatonic Repository scenario</small></dd></div>
+      <div><dt>Setting</dt><dd>Ballarat, 1925<small>Three days and three nights</small></dd></div>
+      <div><dt>Length</dt><dd>1–3 sessions<small>An open sandbox of the town</small></dd></div>
+      <div><dt>Format</dt><dd>79-page PDF<small>Full colour, on DriveThruRPG</small></dd></div>
+    </dl>
+  </div>
+</div>
+
+<section class="block" id="premise">
+  <div class="wrap two">
+    <div class="prose">
+      <span class="eyebrow">Missing, presumed eaten</span>
+      <h2>The premise</h2>
+      <p>Ballarat, 1925. You came up from Melbourne on the morning train, and it began to rain the moment you reached the outskirts of town. It hasn&rsquo;t stopped since.</p>
+      <p>Professor Thomas Hall has hired you to look into the deaths and disappearances of animals in and around the town. Lost-pet posters are going up all over Ballarat. A farmer has found large bones beside neat, dried piles of something that stinks. And the professor is far too busy entertaining the visiting US Navy to look into it himself.</p>
+      <p>Meanwhile the townsfolk are busy blaming each other, men who look a lot like soldiers are unloading heavy canisters at the station, and Ballarat&rsquo;s brand-new sewers run right over the old river.</p>
+      <p class="kicker">You have three days. On the third night, something under Alfred Hall wakes up.</p>
+      <div class="cta-row left">
+        <a class="btn primary" href="https://www.drivethrurpg.com/en/product/528712/cold-brood" rel="external">Get it on DriveThruRPG ✦</a>
+      </div>
+    </div>
+    <div>
+      <div class="board" id="board" role="group" aria-label="Missing pet posters">
+        <button type="button" class="poster" style="--r:-2deg" aria-pressed="false"><span class="head">Lost Dog</span><span class="name">&ldquo;Blue&rdquo;</span><span class="detail">He is not blue. The children named him. Collar found upstream on the Yarrowee.</span><span class="reward">Miss Trom, Bridge St</span></button>
+        <button type="button" class="poster" style="--r:1.6deg" aria-pressed="false"><span class="head">Missing Cat</span><span class="name">&ldquo;Worm&rdquo;</span><span class="detail">Plump. Very plump. Last seen at the Post Office residence, Lydiard St.</span><span class="reward">Ask for Pete</span></button>
+        <button type="button" class="poster" style="--r:.8deg" aria-pressed="false"><span class="head">Lost Dog</span><span class="name">&ldquo;Mr Snuffles&rdquo;</span><span class="detail">Left tied up outside Alfred Hall. Lead still there. Dog is not.</span><span class="reward">Reward: C. Banks, Craig&rsquo;s Royal Hotel</span></button>
+        <button type="button" class="poster" style="--r:-1.2deg" aria-pressed="false"><span class="head">Stock Stolen</span><span class="name">One Cow</span><span class="detail">Taken from the paddock overnight. Only the bones left behind. And a smell.</span><span class="reward">F. Knell, farmer</span></button>
+        <div class="meter" aria-live="polite">
+          <span><b>Science (Geography – Ballarat)</b> &nbsp;<span id="skill">0%</span></span>
+          <span class="bar"><i id="skillBar"></i></span>
+        </div>
+      </div>
+      <p class="board-note">Click a poster to collect it. In the book, every unique poster adds 1% to a special skill the whole group shares. Collect enough and the disappearances start to make a pattern on the map.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="setting" style="padding-top:20px">
+  <div class="wrap">
+    <div class="band"><b>✦</b> The Setting <b>✦</b></div>
+    <div class="prose" style="max-width:44rem">
+      <h2>A gold-rush town, frozen in time</h2>
+      <p>Ballarat was a gold mining town of world renown. The boom and bust of gold rushes usually leaves ghost towns, but Ballarat was too rich to decay and too small to become a city. By the 1920s it has grand buildings far out of proportion to its population, and a strange frozen-in-time feel.</p>
+    </div>
+    <figure class="aerial">
+      <div class="kb" data-shots="[[0.5,0.5,1.0,0.42,0.45,1.3,24],[0.42,0.45,1.3,0.5,0.5,1.0,24]]"><img src="assets/img/panorama-ballarat.jpg" alt="Panorama of Ballarat from above: rooftops, a church spire and the hills beyond"></div>
+      <figcaption class="cite">&ldquo;Panorama at Ballarat, Vic.&rdquo; by Rose Stereograph Co., photographers. Public domain. State Library Victoria. <a href="https://handle.slv.vic.gov.au/10381/63858" rel="external">handle.slv.vic.gov.au/10381/63858</a></figcaption>
+    </figure>
+    <div class="prose setting-note" style="max-width:44rem">
+      <p>The investigation is an open sandbox along Lydiard, Sturt, Grenville and Bridge Streets. Most of its grand buildings still stand today, and every one is illustrated with period photographs.</p>
+    </div>
+    <figure class="aerial">
+      <div class="kb" data-shots="[[0.5,0.5,1.0,0.6,0.55,1.3,24],[0.6,0.55,1.3,0.5,0.5,1.0,24]]"><img loading="lazy" src="assets/img/post-office-tower.jpg" alt="Sturt Street from the Post Office tower, with its gardens down the middle of the road"></div>
+      <figcaption class="cite">&ldquo;Panorama from P.O. [i.e. Post Office] Tower, Ballarat, Vic.&rdquo; by Rose Stereograph Co. Public domain. State Library Victoria. <a href="https://handle.slv.vic.gov.au/10381/63164" rel="external">handle.slv.vic.gov.au/10381/63164</a></figcaption>
+    </figure>
+    <div class="prose setting-note" style="max-width:44rem">
+      <p>Every business on every street is there too, transcribed from the 1925 Sands &amp; McDougall&rsquo;s directory, and the 1934 fire-insurance survey maps every building, so players can wander wherever they like.</p>
+    </div>
+    <figure class="aerial">
+      <div class="kb" data-shots="[[0.5,0.5,1.0,0.5,0.62,1.35,24],[0.5,0.62,1.35,0.5,0.5,1.0,24]]"><img loading="lazy" src="assets/img/sturt-street.jpg" alt="Sturt Street, Ballarat, with crowds, trams and shopfronts"></div>
+      <figcaption class="cite">&ldquo;Sturt Street, Ballarat [Vic.]&rdquo; by George Henry Hutson, photographer. Public domain. State Library Victoria. <a href="https://handle.slv.vic.gov.au/10381/123224" rel="external">handle.slv.vic.gov.au/10381/123224</a></figcaption>
+    </figure>
+    <div class="prose setting-note" style="max-width:44rem">
+      <p>And at the bottom of town stands Alfred Hall, built in a hurry for a royal visit on the boundary between two councils that couldn&rsquo;t agree on anything. Over the river.</p>
+    </div>
+    <figure class="aerial">
+      <div class="kb" data-shots="[[0.5,0.45,1.0,0.5,0.3,1.35,24],[0.5,0.3,1.35,0.5,0.45,1.0,24]]"><img loading="lazy" src="assets/img/alfred-hall-children.jpg" alt="Engraving: the interior of Alfred Hall, packed with children in tiered stands beneath bunting"></div>
+      <figcaption class="cite">&ldquo;Visit of H.R.H. the Duke of Edinburgh to Ballaarat: the children&rsquo;s demonstration in the Alfred Hall&rdquo; (1867). Public domain. State Library Victoria. <a href="https://handle.slv.vic.gov.au/10381/235332" rel="external">handle.slv.vic.gov.au/10381/235332</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block rat-sec" id="a-rat">
+  <div class="wrap two">
+    <div class="prose">
+      <span class="eyebrow">Cold Brood, cold brew</span>
+      <h2>A rat?</h2>
+      <p>Ballarat was famous enough to be a clue in a Sherlock Holmes story. In &ldquo;The Boscombe Valley Mystery&rdquo; (1891), a dying man&rsquo;s last words are misheard, and Holmes covers part of a map of Victoria with his hand. (We&rsquo;ve used his calling card.)</p>
+      <blockquote>
+        <p>&ldquo;A RAT,&rdquo; I read. &ldquo;And now?&rdquo; He raised his hand. &ldquo;BALLARAT.&rdquo;</p>
+        <cite>Arthur Conan Doyle, &ldquo;The Boscombe Valley Mystery&rdquo;</cite>
+      </blockquote>
+      <p>That misheard clue inspired this investigation&rsquo;s title, and a misheard clue of its own.</p>
+    </div>
+    <figure>
+      <div class="rat-map" id="ratMap">
+        <div class="rat-word" id="ratWord" role="img" aria-label="A RAT"><span class="ball">BALL<span class="hand" aria-hidden="true"><span class="card-name">Mr. Sherlock Holmes</span><span class="card-addr">221B, Baker Street</span></span></span><span class="a">A</span>RAT</div>
+      </div>
+      <div class="rat-controls">
+        <button type="button" class="btn ghost" id="ratBtn" aria-pressed="false">Raise your hand</button>
+      </div>
+      <figcaption class="cite">Map: &ldquo;Plan of Ballarat municipalities&rdquo;, engraved by H. Deutsch [186-?], used in the book as Handout #5. Public domain. State Library Victoria. <a href="https://handle.slv.vic.gov.au/10381/118507" rel="external">handle.slv.vic.gov.au/10381/118507</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block weather-sec" id="weather">
+  <div class="fog" aria-hidden="true"></div>
+  <div class="wrap two">
+    <div class="prose">
+      <span class="eyebrow">The Ballarat special</span>
+      <h2>Perpetual winter</h2>
+      <p>Ballarat should feel bleak: endless winter, early dark, rain always threatening and a wind that cuts. The Cold Brood has this supernatural effect. The weather wears down the investigators&rsquo; sanity and keeps driving them indoors.</p>
+      <p>Each time they change location, the Keeper rolls on the weather table. Try it.</p>
+      <div class="roll">
+        <button type="button" class="die" id="rollBtn" aria-label="Roll 1D10 for the weather"><span id="die">10</span></button>
+        <p class="roll-out" id="rollOut" aria-live="polite">Roll the D10.</p>
+      </div>
+      <p class="note">Every morning, too, each investigator makes a Sanity check: the slow toll of waking up cold to another predictably bleak day.</p>
+    </div>
+    <table class="wtable" aria-label="The weather table">
+      <thead><tr><th>D10</th><th>Weather</th><th>What happens</th><th>Roll or SAN</th></tr></thead>
+      <tbody>
+        <tr data-lo="1"><td>1</td><td>A ray of sunshine</td><td>Was that blue sky, for a second?</td><td>Remove all weather penalties.</td></tr>
+        <tr data-lo="2"><td>2</td><td>Heavy overcast</td><td>The Ballarat default.</td><td>No effect.</td></tr>
+        <tr data-lo="3"><td>3</td><td>High wind gust</td><td>Movement halved for 1D4 rounds.</td><td>STR roll. Fail: fall, or drop what you carry.</td></tr>
+        <tr data-lo="4"><td>4</td><td>Sudden downpour</td><td>Heavy rain for the rest of the time outside.</td><td>Penalty die on the next weather roll.</td></tr>
+        <tr data-lo="5" data-hi="6"><td>5–6</td><td>Drizzle, wind, drizzle, wind</td><td>The moment your clothes dry, it starts again.</td><td>SAN 0/1.</td></tr>
+        <tr data-lo="7"><td>7</td><td>Icy fog</td><td>Penalty die on Spot Hidden.</td><td>Listen to hear monsters on the wind.</td></tr>
+        <tr data-lo="8"><td>8</td><td>Cold snap</td><td>Frostbite.</td><td>CON roll. Fail: lose 1 HP.</td></tr>
+        <tr data-lo="9"><td>9</td><td>Eerie calm</td><td>A sudden, unnatural silence.</td><td>SAN 0/1.</td></tr>
+        <tr data-lo="10"><td>10</td><td>Thunderstorm</td><td>The dogs don&rsquo;t like it.</td><td>SAN 1/1D3.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="block keeper" id="keeper">
+  <div class="wrap">
+    <div class="band"><b>✦</b> For the Keeper <b>✦</b></div>
+    <div class="prose" style="max-width:44rem;margin-bottom:28px">
+      <h2>The clock drives this investigation</h2>
+      <p>Investigators can go anywhere in town, but the clock keeps ticking. The book gives the Keeper a day-by-day, night-by-night timetable to pull drifting players back, and three very different ways to win.</p>
+    </div>
+    <details>
+      <summary><span class="eyes">Keeper&rsquo;s eyes only</span><span class="hint">Spoilers for players. Keepers, read on.</span><span class="open">it</span></summary>
+      <div class="inside">
+        <div>
+          <p class="section-title">72 hours</p>
+          <div class="clock">
+            <div><h3><span>1</span> Day &amp; night one</h3><p><b>By day</b>The investigators arrive by train and meet Professor Hall at the Town Hall.</p><p><b>By night</b>A lone creature emerges near the Fountain, kills the postmaster&rsquo;s cat and flies off.</p></div>
+            <div><h3><span>2</span> Day &amp; night two</h3><p><b>By day</b>The mayor&rsquo;s reception for the visiting US Navy.</p><p><b>After midnight</b>Two more emerge. One is trapped in the tunnels under the town; the other kills a police officer.</p></div>
+            <div><h3><span>3</span> Day &amp; night three</h3><p><b>By day</b>Nothing is scheduled. The last day to work it out.</p><p><b>After midnight</b>The whole brood pours out from beneath Alfred Hall, and the hall catches fire.</p></div>
+          </div>
+        </div>
+        <div class="beast">
+          <img loading="lazy" src="assets/img/cicada.webp" alt="Engraving of a cicada, wings spread" width="900" height="382">
+          <div class="prose">
+            <p>Every 59 years, a brood of cicada-like creatures the size of cows emerges from the banks of the Yarrowee River. In 1925 the river lies buried under Ballarat&rsquo;s brand-new sewers and streets. A few early risers have already broken through, hungry and confused.</p>
+            <div class="stat">
+              <h3>Giant Cicadomorpha</h3>
+              <span class="nums">STR 80 CON 80 SIZ 150 DEX 70 INT 30 POW 40 · HP 115 · Armour 2</span>
+              <span>HP is deliberately high: calm them, lead them or poison them. Language: a sort of musical chirping.</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="section-title">Three ways to stop it</p>
+          <div class="ways">
+            <div><h3>Sing to them</h3><p>Mimicking the brood&rsquo;s own Happy Tune calms them. A voice will do, but an instrument is better. Best of all, a harp.</p></div>
+            <div><h3>Make a moon</h3><p>A bright, steady light reads as the full moon and calms them. Or show them the real thing.</p></div>
+            <div><h3>Poison them</h3><p>Break into the military barracks and steal a deadly, experimental insecticide. Feel like a heist? There&rsquo;s a floor plan.</p></div>
+          </div>
+        </div>
+        <div class="book-pages">
+          <img class="book-page" loading="lazy" src="assets/img/page-4.jpg" alt="The book's For the Keeper page, with the 72-hour clock">
+          <img class="book-page mirror" loading="lazy" src="assets/img/page-50.jpg" alt="The book's After Midnight page, inside Alfred Hall">
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="block" id="handouts">
+  <div class="wrap">
+    <div class="band"><b>✦</b> What&rsquo;s Inside <b>✦</b></div>
+    <div class="prose" style="max-width:44rem">
+      <h2>Handouts from the archive</h2>
+      <p>Eight handouts built from real 1920s maps, photographs, newspapers and directories, plus a Keeper&rsquo;s atlas of every block in town.</p>
+    </div>
+    <div class="desk">
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 1: Tourist Map"><img loading="lazy" src="assets/img/handouts/handout-1.jpg" alt="Handout #1: Tourist Map"></button><figcaption><b>A 1925 tourist brochure</b>Picked up in the station foyer</figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 2: Sturt Street"><img loading="lazy" src="assets/img/handouts/handout-2.jpg" alt="Handout #2: Sturt Street"></button><figcaption><b>The view from the clocktower</b></figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 3: Sky Views"><img loading="lazy" src="assets/img/handouts/handout-3.jpg" alt="Handout #3: Sky Views"></button><figcaption><b>Ballarat from the air</b></figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 4: Sewering of Ballarat"><img loading="lazy" src="assets/img/handouts/handout-4.jpg" alt="Handout #4: Sewering of Ballarat"></button><figcaption><b>The news of the day</b>The Herald, 1925</figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 5: 1860s Map of Ballarat"><img loading="lazy" src="assets/img/handouts/handout-5.jpg" alt="Handout #5: 1860s Map of Ballarat"></button><figcaption><b>Where the river used to run</b></figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 6: The Great Cicada"><img loading="lazy" src="assets/img/handouts/handout-6.jpg" alt="Handout #6: The Great Cicada"></button><figcaption><b>Natural history</b>Arthur Bartholomew&rsquo;s plates</figcaption></figure>
+      <figure><button type="button" class="sheet" aria-label="Enlarge Handout 7: Barracks Floor Plan"><img loading="lazy" src="assets/img/handouts/handout-7.jpg" alt="Handout #7: Barracks Floor Plan"></button><figcaption><b>A floor plan for a heist</b></figcaption></figure>
+      <figure class="stack"><button type="button" class="sheet" aria-label="Enlarge Handout 8: Sands &amp; McDougall's Directory, 1925"><img loading="lazy" class="under" src="assets/img/handouts/handout-8b.jpg" alt="Handout #8: Sands &amp; McDougall's Directory, 1925 (a street page)"><img loading="lazy" src="assets/img/handouts/handout-8.jpg" alt="Handout #8: Sands &amp; McDougall's Directory, 1925"></button><figcaption><b>Every business in town</b>The 1925 directory</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block film" id="film">
+  <div class="wrap two">
+    <div class="prose">
+      <span class="eyebrow">Now Showing</span>
+      <h2>Ballarat on film, 1927</h2>
+      <p>The National Film and Sound Archive of Australia has a five-minute silent film, <i>In and Around Ballarat</i>, featuring many of the places in this investigation.</p>
+      <p>The book suggests showing it to your players before you start, with the Town Hall as a landmark to find their bearings.</p>
+    </div>
+    <figure class="screen">
+      <a class="yt" id="filmVideo" href="https://youtu.be/YdXBr3cBkXk" data-id="YdXBr3cBkXk" rel="external" aria-label="Play In and Around Ballarat (1927)">
+        <span class="play" aria-hidden="true"></span>
+        <span class="yt-label">In and Around Ballarat</span>
+      </a>
+      <figcaption><a href="https://youtu.be/YdXBr3cBkXk" rel="external">Watch on YouTube<svg class="ext" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M4.5 2.5H2.5v7h7v-2M7 2.5h2.5V5M9.5 2.5 5.5 6.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block faq" id="before-you-play">
+  <div class="wrap">
+    <div class="band"><b>✦</b> Before You Play <b>✦</b></div>
+    <div class="qa">
+      <div>
+        <h3>How long does it take?</h3>
+        <p>One to three sessions. To play it in one, cut the false leads, where townspeople accuse each other over the missing animals.</p>
+      </div>
+      <div>
+        <h3>What do I need?</h3>
+        <p>The Call of Cthulhu rules, dice, and a group of investigators. The book has everything else: the town, its people, the handouts and a Keeper&rsquo;s atlas.</p>
+      </div>
+      <div>
+        <h3>Is there much Mythos?</h3>
+        <p>It&rsquo;s a creature feature with a light touch of the Mythos, and the book suggests easy ways to add more if your table wants it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="buy">
+  <div class="wrap">
+    <img class="moonlet" src="assets/img/moon.webp" alt="" width="92" height="92">
+    <h2>Cold Brood</h2>
+    <p>A Call of Cthulhu scenario set in Ballarat, 1925. Available now as a full-colour PDF from DriveThruRPG.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://www.drivethrurpg.com/en/product/528712/cold-brood" rel="external">Get it on DriveThruRPG ✦</a>
+    </div>
+  </div>
+</section>
+
+<dialog class="hviewer" id="viewer" aria-label="Handout">
+  <div class="viewer-bar">
+    <span class="viewer-title" id="viewerTitle"></span>
+    <span class="viewer-count" id="viewerCount"></span>
+    <button type="button" class="viewer-close" id="viewerClose" aria-label="Close">✕</button>
+  </div>
+  <div class="viewer-stage" id="viewerStage"><img id="viewerImg" alt=""></div>
+  <button type="button" class="viewer-nav prev" id="viewerPrev" aria-label="Previous handout">‹</button>
+  <button type="button" class="viewer-nav next" id="viewerNext" aria-label="Next handout">›</button>
+  <p class="viewer-hint">Click or tap the handout to zoom in.</p>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Cold Brood</h3>
+      <p>By Mitchell Harrop, Eric Jong, Alex Shermon, and friends.</p>
+      <p>Also by us: <a href="../">To the Cyclorama</a>, a free horror adventure set in Melbourne, 1926.</p>
+    </div>
+    <div>
+      <h3>Acknowledgement of Country</h3>
+      <p>Cold Brood is set in Ballarat, on the lands of the Wadawurrung People. We acknowledge the Wadawurrung as the Traditional Owners of this Country and pay our respects to their Elders past and present. The Yarrowee River runs through this story.</p>
+    </div>
+    <div>
+      <h3>Images &amp; sources</h3>
+      <p>Historical images are public domain, courtesy of <a href="https://www.slv.vic.gov.au/">State Library Victoria</a> and <a href="https://collections.museumsvictoria.com.au/">Museums Victoria</a>.</p>
+      <p><a href="credits/">Credits &amp; Sources</a></p>
+    </div>
+    <div class="fine">
+      <p>Call of Cthulhu is a Trademark of Chaosium Inc. and is used with their permission via the OBS Community Content program. For more information please visit Chaosium&rsquo;s website: <a href="https://www.chaosium.com/">www.chaosium.com</a></p>
+      <p>&copy; 2026 Mitchell Harrop, Eric Jong, Alex Shermon, and friends.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/coldbrood.js"></script>
+</body>
+</html>
