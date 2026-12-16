@@ -40,3 +40,9 @@ Counts include every download, including bots and repeat downloads, so treat the
 ## Publishing the site
 
 To publish: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+
+## Cold Brood
+
+https://notamitchell.github.io/rpg/coldbrood/
+
+A separate page for *Cold Brood* (Ballarat, 1925), a Call of Cthulhu scenario, in `coldbrood/`. It has its own styles, script and images (`coldbrood/assets/`) and only borrows the shared font files, so it never changes the To the Cyclorama page. Its buy buttons link to DriveThruRPG; the PDF is not hosted here.
